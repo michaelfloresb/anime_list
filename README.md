@@ -91,4 +91,4 @@ Sigue estos pasos para ejecutar el proyecto localmente:
 Este proyecto está bajo la licencia MIT.
 
 ---
-**Desarrollado con ❤️ por [Tu Nombre/Usuario]**
+**Desarrollado con ❤️ por Michael Flores**
